@@ -1,6 +1,6 @@
 # The T-Optimal Times
 
-*Adaptive design and model discrimination, every **Monday and Thursday at 7:00 am** (New York). Follows the line from Box & Hill (1967) and Atkinson & Fedorov (1975) to Ying Hung's simulator selection (2023).*
+*Adaptive design and model discrimination, every **Monday and Thursday at 6:00 am** (New York). Follows the line from Box & Hill (1967) and Atkinson & Fedorov (1975) to Ying Hung's simulator selection (2023).*
 
 ## Latest issue
 
