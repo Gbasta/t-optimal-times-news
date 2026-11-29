@@ -8,27 +8,14 @@
     {
       "section": "front_page",
       "title": "When precision exceeds fidelity: systematic error quantification for inference with misspecified simulators",
-      "authors": "M. J. Yantovski-Barth, Hengyue Zhang, Nolan Smyth, Aristeidis Amvrosiadis, Martin Bureau, Yashar Hezaveh et al.",
+      "authors": "M. J. Yantovski-Barth, Hengyue Zhang, Nolan Smyth, Aristeidis Amvrosiadis, Martin Bureau, Yashar Hezaveh, Laurence Perreault-Levasseur",
       "year": 2026,
       "venue": "arXiv astro-ph.IM",
       "doi": "",
       "arxiv": "2611.33282",
       "url": "https://arxiv.org/abs/2611.33282",
-      "tldr": "When simulators are misspecified, evidence-weighted model averaging can understate systematic uncertainty.",
-      "why": "M-open setting where all simulators are wrong.",
-      "verified_via": "arxiv"
-    },
-    {
-      "section": "front_page",
-      "title": "Bayesian Calibration of Computer Experiments and Extrapolation",
-      "authors": "Jingyi Li, Shifeng Xiong",
-      "year": 2026,
-      "venue": "arXiv stat.ME",
-      "doi": "10.48550/arxiv.2611.29567",
-      "arxiv": "2611.29567",
-      "url": "https://arxiv.org/abs/2611.29567",
-      "tldr": "Adds a residual process to the discrepancy decomposition so calibration stays meaningful when the Taylor approximation is biased.",
-      "why": "Discrepancy and identifiability.",
+      "tldr": "Evidence-weighted averaging can hide simulator systematics; influence maps propagate discrepancy residuals into a first-order bias correction.",
+      "why": "M-open warning: evidence favours the best-fitting wrong model.",
       "verified_via": "arxiv"
     },
     {
@@ -40,9 +27,22 @@
       "doi": "10.48550/arxiv.2611.28889",
       "arxiv": "2611.28889",
       "url": "https://arxiv.org/abs/2611.28889",
-      "tldr": "Defines the physics/discrepancy split a priori through kernel orthogonalization.",
-      "why": "Well-defined calibration targets.",
-      "verified_via": "openalex"
+      "tldr": "Canonical parameter = weighted least-squares best fit over a user-chosen domain, with a discrepancy orthogonal to the physical model.",
+      "why": "Close to an L2 projection target with declared mu.",
+      "verified_via": "arxiv"
+    },
+    {
+      "section": "front_page",
+      "title": "Bayesian Calibration of Computer Experiments and Extrapolation",
+      "authors": "Jingyi Li, Shifeng Xiong",
+      "year": 2026,
+      "venue": "arXiv stat.ME",
+      "doi": "10.48550/arxiv.2611.29567",
+      "arxiv": "2611.29567",
+      "url": "https://arxiv.org/abs/2611.29567",
+      "tldr": "Adds a residual process to the discrepancy decomposition model so calibration stays meaningful when the Taylor approximation is biased.",
+      "why": "Identifiable calibration under discrepancy.",
+      "verified_via": "arxiv"
     },
     {
       "section": "authors",
@@ -59,28 +59,28 @@
     },
     {
       "section": "coming_up",
-      "title": "JSM 2027, Chicago",
+      "title": "JSM 2027",
       "authors": "",
       "year": 2027,
-      "venue": "Joint Statistical Meetings",
+      "venue": "Joint Statistical Meetings, Chicago",
       "doi": "",
       "arxiv": "",
-      "url": "https://ww2.amstat.org/meetings/jsm/2027/",
-      "tldr": "Contributed-abstract window 1 Dec 2026 to 1 Feb 2027; dates 7-12 or 8-12 August 2027 (sources disagree).",
+      "url": "https://ww2.amstat.org/meetings/jsm/2027/submissions.cfm",
+      "tldr": "8-12 August 2027; contributed abstracts 1 December 2026 to 1 February 2027 (11:59 p.m. ET).",
       "why": "",
       "verified_via": "web"
     },
     {
       "section": "classic",
-      "title": "Discrimination Among Mechanistic Models",
-      "authors": "G. E. P. Box, W. J. Hill",
-      "year": 1967,
-      "venue": "Technometrics 9(1):57-71",
-      "doi": "10.1080/00401706.1967.10490441",
+      "title": "Designs for Discriminating Between Two Rival Models",
+      "authors": "William G. Hunter, Albey M. Reiner",
+      "year": 1965,
+      "venue": "Technometrics 7(3):307-323",
+      "doi": "10.1080/00401706.1965.10490265",
       "arxiv": "",
-      "url": "https://doi.org/10.1080/00401706.1967.10490441",
-      "tldr": "Sequential design to discriminate rival models.",
-      "why": "Start of the lineage.",
+      "url": "https://doi.org/10.1080/00401706.1965.10490265",
+      "tldr": "Next run where two fitted models disagree most.",
+      "why": "",
       "verified_via": "crossref"
     }
   ],
@@ -92,14 +92,32 @@
       "results": 34
     },
     {
+      "name": "arXiv abstract pages",
+      "query": "2611.33282; 2611.28889",
+      "status": "ok",
+      "results": 2
+    },
+    {
       "name": "Web search",
-      "query": "SIAM UQ 2026 dates; SRC 2027; JSM 2027",
+      "query": "mODa 2027 dates; ENAR 2027 dates; DAE 2027",
       "status": "ok",
       "results": 3
     },
     {
+      "name": "ENAR site",
+      "query": "https://www.enar.org/meetings/spring2027/",
+      "status": "failed",
+      "results": 0
+    },
+    {
+      "name": "ASA JSM 2027 pages",
+      "query": "jsm/2027/ and jsm/2027/submissions.cfm",
+      "status": "ok",
+      "results": 2
+    },
+    {
       "name": "Crossref",
-      "query": "10.1080/00401706.1967.10490441",
+      "query": "10.1080/00401706.1965.10490265",
       "status": "ok",
       "results": 1
     }

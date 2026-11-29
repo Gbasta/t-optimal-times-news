@@ -7,11 +7,11 @@
 <!-- LATEST:START -->
 **[Saturday, 28 November 2026](issues/2026/2026-11-28.md)**
 
-Nothing citing the four seed papers this week, but three fresh papers on misspecified simulators, calibration discrepancy and identifiability.
+Nothing new cites the four seed papers this week, but three new papers ask what a simulator's parameters and errors mean once the simulator is wrong.
 
 - When precision exceeds fidelity: systematic error quantification for inference with misspecified simulators
-- Bayesian Calibration of Computer Experiments and Extrapolation
 - Separating physics from discrepancy: Orthogonalized kernels for physics-encoded system identification
+- Bayesian Calibration of Computer Experiments and Extrapolation
 <!-- LATEST:END -->
 
 ## Archive
