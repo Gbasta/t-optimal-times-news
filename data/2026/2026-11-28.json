@@ -1,48 +1,48 @@
 {
   "date": "2026-11-28",
   "window": {
-    "from": "2026-11-25",
+    "from": "2026-11-21",
     "to": "2026-11-28"
   },
   "items": [
     {
       "section": "front_page",
-      "title": "A Bayesian-Geometric Reading of Classical Model-Based Optimal Design",
-      "authors": "Mohamed Tarek",
+      "title": "When precision exceeds fidelity: systematic error quantification for inference with misspecified simulators",
+      "authors": "M. J. Yantovski-Barth, Hengyue Zhang, Nolan Smyth, Aristeidis Amvrosiadis, Martin Bureau, Yashar Hezaveh et al.",
       "year": 2026,
-      "venue": "arXiv",
+      "venue": "arXiv astro-ph.IM",
       "doi": "",
-      "arxiv": "2611.04450",
-      "url": "https://arxiv.org/abs/2611.04450",
-      "tldr": "Classical criteria (D, T, L, C, A) appear as leading-order terms of expected prior-posterior dissimilarity in the large-sample limit.",
-      "why": "Puts T-optimality in a Bayesian frame.",
+      "arxiv": "2611.33282",
+      "url": "https://arxiv.org/abs/2611.33282",
+      "tldr": "When simulators are misspecified, evidence-weighted model averaging can understate systematic uncertainty.",
+      "why": "M-open setting where all simulators are wrong.",
       "verified_via": "arxiv"
     },
     {
       "section": "front_page",
-      "title": "On the robustness of locally D-optimal designs under parameter uncertainty in single-factor generalized linear models",
-      "authors": "Osama Idais",
+      "title": "Bayesian Calibration of Computer Experiments and Extrapolation",
+      "authors": "Jingyi Li, Shifeng Xiong",
       "year": 2026,
-      "venue": "arXiv",
-      "doi": "",
-      "arxiv": "2611.11785",
-      "url": "https://arxiv.org/abs/2611.11785",
-      "tldr": "Whether a locally D-optimal design stays Bayesian D-optimal depends on the prior's form and dispersion.",
-      "why": "Local-optimality fragility.",
+      "venue": "arXiv stat.ME",
+      "doi": "10.48550/arxiv.2611.29567",
+      "arxiv": "2611.29567",
+      "url": "https://arxiv.org/abs/2611.29567",
+      "tldr": "Adds a residual process to the discrepancy decomposition so calibration stays meaningful when the Taylor approximation is biased.",
+      "why": "Discrepancy and identifiability.",
       "verified_via": "arxiv"
     },
     {
       "section": "front_page",
-      "title": "The minimax value of outcome feedback in budget-constrained adaptive sampling",
-      "authors": "Shengye Tao",
+      "title": "Separating physics from discrepancy: Orthogonalized kernels for physics-encoded system identification",
+      "authors": "Cesare Donati, Carlo Novara, Fabrizio Dabbene, Martina Mammarella",
       "year": 2026,
       "venue": "arXiv",
-      "doi": "",
-      "arxiv": "2611.28252",
-      "url": "https://arxiv.org/abs/2611.28252",
-      "tldr": "Under symmetry conditions, outcome-adaptive sampling gives no minimax advantage over response indicators alone.",
-      "why": "When adaptivity pays.",
-      "verified_via": "arxiv"
+      "doi": "10.48550/arxiv.2611.28889",
+      "arxiv": "2611.28889",
+      "url": "https://arxiv.org/abs/2611.28889",
+      "tldr": "Defines the physics/discrepancy split a priori through kernel orthogonalization.",
+      "why": "Well-defined calibration targets.",
+      "verified_via": "openalex"
     },
     {
       "section": "authors",
@@ -53,66 +53,55 @@
       "doi": "10.1080/24754269.2026.2762662",
       "arxiv": "",
       "url": "https://doi.org/10.1080/24754269.2026.2762662",
-      "tldr": "Time-series forecasting paper; off-topic.",
+      "tldr": "Time-series forecasting; off-topic.",
       "why": "",
       "verified_via": "openalex"
     },
     {
-      "section": "classic",
-      "title": "The design of experiments for discriminating between two rival models",
-      "authors": "A. C. Atkinson, V. V. Fedorov",
-      "year": 1975,
-      "venue": "Biometrika 62(1):57-70",
-      "doi": "10.1093/biomet/62.1.57",
+      "section": "coming_up",
+      "title": "JSM 2027, Chicago",
+      "authors": "",
+      "year": 2027,
+      "venue": "Joint Statistical Meetings",
+      "doi": "",
       "arxiv": "",
-      "url": "https://doi.org/10.1093/biomet/62.1.57",
-      "tldr": "The T-criterion for discriminating rival models.",
-      "why": "Root of the lineage.",
+      "url": "https://ww2.amstat.org/meetings/jsm/2027/",
+      "tldr": "Contributed-abstract window 1 Dec 2026 to 1 Feb 2027; dates 7-12 or 8-12 August 2027 (sources disagree).",
+      "why": "",
+      "verified_via": "web"
+    },
+    {
+      "section": "classic",
+      "title": "Discrimination Among Mechanistic Models",
+      "authors": "G. E. P. Box, W. J. Hill",
+      "year": 1967,
+      "venue": "Technometrics 9(1):57-71",
+      "doi": "10.1080/00401706.1967.10490441",
+      "arxiv": "",
+      "url": "https://doi.org/10.1080/00401706.1967.10490441",
+      "tldr": "Sequential design to discriminate rival models.",
+      "why": "Start of the lineage.",
       "verified_via": "crossref"
     }
   ],
   "sources": [
     {
-      "name": "arXiv",
-      "query": "core keywords in stat.ME/CO/AP, math.ST, newest first",
+      "name": "candidates.md (arXiv, OpenAlex, Crossref)",
+      "query": "script-built candidate file, window 2026-11-21 to 2026-11-28",
       "status": "ok",
-      "results": 50
-    },
-    {
-      "name": "OpenAlex lineage",
-      "query": "cites four seed W-ids from 2026-11-25",
-      "status": "ok",
-      "results": 0
-    },
-    {
-      "name": "OpenAlex authors",
-      "query": "17 watched author ids from 2026-11-25",
-      "status": "ok",
-      "results": 2
-    },
-    {
-      "name": "Crossref Technometrics",
-      "query": "from-pub-date 2026-11-25",
-      "status": "ok",
-      "results": 0
-    },
-    {
-      "name": "Crossref works lookup",
-      "query": "10.1111/1467-9868.00294",
-      "status": "failed",
-      "results": 0
-    },
-    {
-      "name": "Crossref works lookup",
-      "query": "10.1093/biomet/62.1.57",
-      "status": "ok",
-      "results": 1
+      "results": 34
     },
     {
       "name": "Web search",
-      "query": "conference dates 2027 (SRC, QPRC, ENAR, SIAM UQ)",
+      "query": "SIAM UQ 2026 dates; SRC 2027; JSM 2027",
       "status": "ok",
-      "results": 0
+      "results": 3
+    },
+    {
+      "name": "Crossref",
+      "query": "10.1080/00401706.1967.10490441",
+      "status": "ok",
+      "results": 1
     }
   ]
 }
