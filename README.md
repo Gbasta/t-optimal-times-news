@@ -1,19 +1,18 @@
 # The T-Optimal Times
 
-**Read it:** https://gbasta.github.io/t-optimal-times/ · **RSS:** https://gbasta.github.io/t-optimal-times/feed.xml
+*A daily digest on adaptive design and model discrimination, following the line from Box & Hill (1967) and Atkinson & Fedorov (1975) to Ying Hung's simulator selection (2023).*
 
-## What's here
+## Latest issue
 
-| Path | What it is |
-|---|---|
-| `library/library.bib`, `library/papers.csv` | Every paper featured so far, checked against Crossref or arXiv. The BibTeX imports into Zotero. |
-| `data/<issue>/` | Structured data behind each issue |
+<!-- LATEST:START -->
 
-## Getting the data
+It covers:
+- how Box & Hill and Atkinson & Fedorov lead to Hung, Lin & Wu (2023);
+<!-- LATEST:END -->
 
-- **Everything:** green **Code** button → **Download ZIP**, or `git clone`.
-- **Papers:** `library/library.bib` (Zotero: File → Import) or `library/papers.csv` (Excel, Sheets, pandas).
+## Archive
 
-## How it's made
-
-API requests made for this project carry no personal details.
+<!-- ARCHIVE:START -->
+| Date | Issue | Data |
+|---|---|---|
+<!-- ARCHIVE:END -->
