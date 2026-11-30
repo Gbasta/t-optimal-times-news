@@ -5,13 +5,13 @@
 ## Latest issue
 
 <!-- LATEST:START -->
-**[Saturday, 28 November 2026](issues/2026/2026-11-28.md)**
+**[Monday, 30 November 2026](issues/2026/2026-11-30.md)**
 
-Nothing new cites the four seed papers this week, but three new papers ask what a simulator's parameters and errors mean once the simulator is wrong.
+Nothing new cites the four seed papers again. This week's design news is about planning experiments when the fitted model, or every fitted model, may be wrong.
 
-- When precision exceeds fidelity: systematic error quantification for inference with misspecified simulators
-- Separating physics from discrepancy: Orthogonalized kernels for physics-encoded system identification
-- Bayesian Calibration of Computer Experiments and Extrapolation
+- Robust Design and Misspecification Detection for Count Models
+- Stable but Hidden: Identifiability and Experimental Design under Missing Compositional Support
+- Surrogate-Based Bayesian Calibration Methods for Chaotic Systems: A Comparison of Traditional and Nontraditional Approaches
 <!-- LATEST:END -->
 
 ## Archive
@@ -19,5 +19,6 @@ Nothing new cites the four seed papers this week, but three new papers ask what 
 <!-- ARCHIVE:START -->
 | Date | Issue | Data |
 |---|---|---|
+| 2026-11-30 | [Monday, 30 November 2026](issues/2026/2026-11-30.md) | [data](system/data/2026/2026-11-30.json) |
 | 2026-11-28 | [Saturday, 28 November 2026](issues/2026/2026-11-28.md) | [data](system/data/2026/2026-11-28.json) |
 <!-- ARCHIVE:END -->

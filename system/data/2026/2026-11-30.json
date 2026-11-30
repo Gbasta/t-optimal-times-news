@@ -1,0 +1,204 @@
+{
+  "date": "2026-11-30",
+  "window": {
+    "from": "2026-11-23",
+    "to": "2026-11-30"
+  },
+  "items": [
+    {
+      "section": "front_page",
+      "title": "Robust Design and Misspecification Detection for Count Models",
+      "authors": "Linglong Kong, Rui Hu, Jordan Slessor",
+      "year": 2027,
+      "venue": "Statistica Sinica",
+      "doi": "10.5705/ss.202025.0089",
+      "arxiv": "",
+      "url": "https://doi.org/10.5705/ss.202025.0089",
+      "tldr": "Two stages: an XICOR test of residual-design dependence detects misspecification, then robust criteria design Poisson and negative-binomial experiments.",
+      "why": "A working pilot-then-design scheme under misspecification.",
+      "verified_via": "openalex",
+      "figure": "method sketch"
+    },
+    {
+      "section": "front_page",
+      "title": "Stable but Hidden: Identifiability and Experimental Design under Missing Compositional Support",
+      "authors": "Harry Sevi, Joonatan E. M. Laulainen",
+      "year": 2026,
+      "venue": "arXiv cs.LG",
+      "doi": "",
+      "arxiv": "2611.30070",
+      "url": "https://arxiv.org/abs/2611.30070",
+      "tldr": "Different response functions can match every observed composition yet disagree on unobserved ones; they design joint measurements for that invisible subspace.",
+      "why": "Rival fits that agree on the data seen so far are what a discrimination design must break; ensemble disagreement proved a poor guide.",
+      "verified_via": "arxiv",
+      "figure": "method sketch"
+    },
+    {
+      "section": "front_page",
+      "title": "Surrogate-Based Bayesian Calibration Methods for Chaotic Systems: A Comparison of Traditional and Nontraditional Approaches",
+      "authors": "Maike F. Holthuijzen, Atlanta Chakraborty, Elizabeth Krath, Tommie Catanach",
+      "year": 2026,
+      "venue": "SIAM/ASA Journal on Uncertainty Quantification",
+      "doi": "10.1137/25m1783618",
+      "arxiv": "",
+      "url": "https://doi.org/10.1137/25m1783618",
+      "tldr": "Compares Calibrate-Emulate-Sample, history matching, Bayesian optimal experimental design and a goal-oriented variant on Lorenz 96 and quasi-geostrophic models.",
+      "why": "An even-handed benchmark of emulator-based calibration, including design-driven calibration.",
+      "verified_via": "crossref",
+      "figure": "method sketch"
+    },
+    {
+      "section": "coming_up",
+      "title": "AISTATS 2027: discussion closes 3 Dec 2026; decisions 20 Jan 2027; conference 3-6 May 2027",
+      "authors": "",
+      "year": 2027,
+      "venue": "AISTATS",
+      "doi": "",
+      "arxiv": "",
+      "url": "https://virtual.aistats.org/Conferences/2027/Dates",
+      "tldr": "",
+      "why": "",
+      "verified_via": "web",
+      "figure": ""
+    },
+    {
+      "section": "coming_up",
+      "title": "JSM 2027 contributed abstracts open 1 Dec 2026, close 1 Feb 2027; meeting 8-12 Aug 2027",
+      "authors": "",
+      "year": 2027,
+      "venue": "JSM",
+      "doi": "",
+      "arxiv": "",
+      "url": "https://ww2.amstat.org/meetings/jsm/2027/submissions.cfm",
+      "tldr": "",
+      "why": "",
+      "verified_via": "web",
+      "figure": ""
+    },
+    {
+      "section": "classic",
+      "title": "The Equivalence of Two Extremum Problems",
+      "authors": "J. Kiefer, J. Wolfowitz",
+      "year": 1960,
+      "venue": "Canadian Journal of Mathematics 12:363-366",
+      "doi": "10.4153/CJM-1960-030-4",
+      "arxiv": "",
+      "url": "https://doi.org/10.4153/CJM-1960-030-4",
+      "tldr": "D-optimal and G-optimal designs coincide.",
+      "why": "Equivalence-condition checking of designs, carried forward by later criteria including T-optimality.",
+      "verified_via": "crossref",
+      "figure": ""
+    }
+  ],
+  "sources": [
+    {
+      "name": "arXiv (candidate file)",
+      "query": "core keywords in stat.ME, stat.CO, stat.AP, math.ST, stat.ML, cs.LG",
+      "status": "ok",
+      "results": 18
+    },
+    {
+      "name": "OpenAlex (candidate file)",
+      "query": "citing Box & Hill 1967; Atkinson & Fedorov 1975a, 1975b; Hung, Lin & Wu 2023",
+      "status": "ok",
+      "results": 0
+    },
+    {
+      "name": "OpenAlex (candidate file)",
+      "query": "citing the second ring",
+      "status": "ok",
+      "results": 12
+    },
+    {
+      "name": "OpenAlex (candidate file)",
+      "query": "watched authors",
+      "status": "ok",
+      "results": 7
+    },
+    {
+      "name": "Crossref (candidate file)",
+      "query": "21 journals since 2026-11-16",
+      "status": "ok",
+      "results": 71
+    },
+    {
+      "name": "arXiv HTML figures (candidate file)",
+      "query": "top arXiv candidates",
+      "status": "ok",
+      "results": 5
+    },
+    {
+      "name": "Crossref",
+      "query": "works/10.5705/ss.202025.0089",
+      "status": "ok",
+      "results": 1
+    },
+    {
+      "name": "OpenAlex",
+      "query": "works/doi:10.5705/ss.202025.0089 (abstract)",
+      "status": "ok",
+      "results": 1
+    },
+    {
+      "name": "Crossref",
+      "query": "works/10.1137/25m1783618",
+      "status": "ok",
+      "results": 1
+    },
+    {
+      "name": "Crossref",
+      "query": "works/10.4153/CJM-1960-030-4",
+      "status": "ok",
+      "results": 1
+    },
+    {
+      "name": "arXiv",
+      "query": "abs/2611.30070, abs/2611.31695, abs/2611.37272",
+      "status": "ok",
+      "results": 3
+    },
+    {
+      "name": "web search",
+      "query": "Spring Research Conference 2027; mODa 2026/2027; ENAR 2027; AISTATS 2027",
+      "status": "ok",
+      "results": 4
+    },
+    {
+      "name": "web",
+      "query": "enar.org/meetings/spring2027/",
+      "status": "failed",
+      "results": 0
+    },
+    {
+      "name": "web",
+      "query": "virtual.aistats.org/Conferences/2027/Dates; ww2.amstat.org JSM 2027 submissions",
+      "status": "ok",
+      "results": 2
+    }
+  ],
+  "figures_check": {
+    "diagram_check": "rendered with mermaid-cli",
+    "results": [
+      {
+        "kind": "diagram",
+        "where": "Front page item 1",
+        "status": "kept"
+      },
+      {
+        "kind": "diagram",
+        "where": "Front page item 2",
+        "status": "kept"
+      },
+      {
+        "kind": "diagram",
+        "where": "Front page item 3",
+        "status": "kept"
+      },
+      {
+        "kind": "diagram",
+        "where": "This issue at a glance",
+        "status": "kept"
+      }
+    ]
+  }
+}
