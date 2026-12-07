@@ -5,13 +5,13 @@
 ## Latest issue
 
 <!-- LATEST:START -->
-**[Monday, 30 November 2026](issues/2026/2026-11-30.md)**
+**[Monday, 7 December 2026](issues/2026/2026-12-07.md)**
 
-Nothing new cites the four seed papers again. This week's design news is about planning experiments when the fitted model, or every fitted model, may be wrong.
+Three ways to choose among models: exact worst-case design for categorical computer experiments, neural screening of rival kinetics, and an acquisition rule that seeks out where a mechanism and its correction disagree.
 
-- Robust Design and Misspecification Detection for Count Models
-- Stable but Hidden: Identifiability and Experimental Design under Missing Compositional Support
-- Surrogate-Based Bayesian Calibration Methods for Chaotic Systems: A Comparison of Traditional and Nontraditional Approaches
+- Exact Evaluation and Optimization of the G-Criterion for Categorical Experimental Design: An Integer Programming Approach
+- Physics-constrained neural search for model discrimination and complexity reduction in seed imbibition
+- LIMBO: LLM-Guided Interpretable Mechanism-Calibrated Bayesian Optimization
 <!-- LATEST:END -->
 
 ## Archive
@@ -19,6 +19,7 @@ Nothing new cites the four seed papers again. This week's design news is about p
 <!-- ARCHIVE:START -->
 | Date | Issue | Data |
 |---|---|---|
+| 2026-12-07 | [Monday, 7 December 2026](issues/2026/2026-12-07.md) | [data](system/data/2026/2026-12-07.json) |
 | 2026-11-30 | [Monday, 30 November 2026](issues/2026/2026-11-30.md) | [data](system/data/2026/2026-11-30.json) |
 | 2026-11-28 | [Saturday, 28 November 2026](issues/2026/2026-11-28.md) | [data](system/data/2026/2026-11-28.json) |
 <!-- ARCHIVE:END -->

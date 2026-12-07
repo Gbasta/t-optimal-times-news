@@ -1,0 +1,248 @@
+{
+  "date": "2026-12-07",
+  "window": {
+    "from": "2026-11-30",
+    "to": "2026-12-07"
+  },
+  "items": [
+    {
+      "section": "front_page",
+      "title": "Exact Evaluation and Optimization of the G-Criterion for Categorical Experimental Design: An Integer Programming Approach",
+      "authors": "Pouya Ahadi, Kamran Paynabar",
+      "year": 2026,
+      "venue": "arXiv stat.ML",
+      "doi": "",
+      "arxiv": "2612.02634",
+      "url": "https://arxiv.org/abs/2612.02634",
+      "tldr": "Integer programming gives the exact worst-case GP predictive variance for categorical computer experiments; maximin-Hamming designs give up a median 4.9% of it.",
+      "why": "An exact, certified way to evaluate a nested min-max design criterion, the same structure as T-optimality, for qualitative simulator inputs.",
+      "verified_via": "arxiv",
+      "figure": "method sketch"
+    },
+    {
+      "section": "front_page",
+      "title": "Physics-constrained neural search for model discrimination and complexity reduction in seed imbibition",
+      "authors": "Luca Meacci, Angiolo Farina, Amin Aliyari, Vincenzo di Bari, Lorenzo Fusi, Duccio Fanelli",
+      "year": 2026,
+      "venue": "arXiv",
+      "doi": "10.48550/arxiv.2611.41247",
+      "arxiv": "2611.41247",
+      "url": "https://arxiv.org/abs/2611.41247",
+      "tldr": "Positive-rate neural networks search every admissible imbibition kinetics; what survives is a closed-form model with six constants for four temperatures.",
+      "why": "Cites Atkinson & Fedorov (1975a) and uses flexible learners to screen rival mechanistic forms.",
+      "verified_via": "arxiv",
+      "figure": "method sketch"
+    },
+    {
+      "section": "front_page",
+      "title": "LIMBO: LLM-Guided Interpretable Mechanism-Calibrated Bayesian Optimization",
+      "authors": "Mingyuan Hou, Qiaozhu Zhai, Wenkai Zhang, Yuhang Zhu, Hongbin Pei, Haozhe Li, Xiaohong Guan",
+      "year": 2026,
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv": "2612.06880",
+      "url": "https://arxiv.org/abs/2612.06880",
+      "tldr": "LLM-proposed mechanisms become basis functions beside a residual GP; acquisition uses the KL divergence between mechanism-only and full posteriors.",
+      "why": "It samples where a mechanistic model and its discrepancy-corrected version disagree, a working cousin of designing runs that separate structure from discrepancy.",
+      "verified_via": "arxiv",
+      "figure": "https://arxiv.org/html/2612.06880v1/LIMBO_workflow_editable2.png"
+    },
+    {
+      "section": "lineage",
+      "title": "When everyone can build a model: mechanistic inference in the age of AI",
+      "authors": "Marvin van Aalst, Adèle H. Ribeiro, Anna Matuszyńska",
+      "year": 2026,
+      "venue": "Frontiers in Systems Biology",
+      "doi": "10.3389/fsysb.2026.2025811",
+      "arxiv": "",
+      "url": "https://doi.org/10.3389/fsysb.2026.2025811",
+      "tldr": "Cites Box & Hill 1967. Grey-box models that predict well need not have the right mechanism.",
+      "why": "",
+      "verified_via": "openalex"
+    },
+    {
+      "section": "lineage",
+      "title": "Physics-constrained neural search for model discrimination and complexity reduction in seed imbibition",
+      "authors": "Luca Meacci et al.",
+      "year": 2026,
+      "venue": "arXiv",
+      "doi": "10.48550/arxiv.2611.41247",
+      "arxiv": "2611.41247",
+      "url": "https://arxiv.org/abs/2611.41247",
+      "tldr": "Cites Atkinson & Fedorov 1975a (front page).",
+      "why": "",
+      "verified_via": "openalex"
+    },
+    {
+      "section": "lineage",
+      "title": "Grain-conditioned fixed-feature neural Ritz inversion with error-aware profile design for grain-boundary compliance identification in granite thermoelasticity",
+      "authors": "Wei Li, Yunan Li, Zhuoxiong Huang, Yifan Xu, Jingwen Liu, Lixin Zhang",
+      "year": 2027,
+      "venue": "Computers and Geotechnics 204, 108926",
+      "doi": "10.1016/j.compgeo.2026.108926",
+      "arxiv": "",
+      "url": "https://doi.org/10.1016/j.compgeo.2026.108926",
+      "tldr": "Cites Atkinson & Fedorov 1975b. No abstract available; listed by title only.",
+      "why": "",
+      "verified_via": "crossref"
+    },
+    {
+      "section": "authors",
+      "title": "Collaborative Analysis for Paired A/B Testing Experiments",
+      "authors": "Qiong Zhang, Lulu Kang, Xinwei Deng",
+      "year": 2027,
+      "venue": "Statistica Sinica",
+      "doi": "10.5705/ss.202024.0227",
+      "arxiv": "",
+      "url": "https://doi.org/10.5705/ss.202024.0227",
+      "tldr": "Joint analysis of several A/B tests run on one user population, where each user's responses are correlated across tests.",
+      "why": "",
+      "verified_via": "openalex"
+    },
+    {
+      "section": "coming_up",
+      "title": "NeurIPS 2026",
+      "authors": "",
+      "year": 2026,
+      "venue": "Sydney, Atlanta, Paris",
+      "doi": "",
+      "arxiv": "",
+      "url": "https://neurips.cc/Conferences/2026/Dates",
+      "tldr": "Sydney main conference 8–10 Dec; Atlanta and Paris 9–11 Dec; workshops to 13 Dec.",
+      "why": "",
+      "verified_via": "web"
+    },
+    {
+      "section": "coming_up",
+      "title": "ICML 2027",
+      "authors": "",
+      "year": 2027,
+      "venue": "",
+      "doi": "",
+      "arxiv": "",
+      "url": "https://icml.cc/Conferences/2027/Dates",
+      "tldr": "Abstracts due 14 Jan 2027, full papers 22 Jan 2027 (AoE); main conference 2–4 Aug 2027.",
+      "why": "",
+      "verified_via": "web"
+    },
+    {
+      "section": "classic",
+      "title": "Sequential Design of Experiments",
+      "authors": "Herman Chernoff",
+      "year": 1959,
+      "venue": "The Annals of Mathematical Statistics 30(3):755-770",
+      "doi": "10.1214/aoms/1177706205",
+      "arxiv": "",
+      "url": "https://doi.org/10.1214/aoms/1177706205",
+      "tldr": "Experimentation as a sequence: which experiment next, and when to stop.",
+      "why": "",
+      "verified_via": "crossref"
+    }
+  ],
+  "sources": [
+    {
+      "name": "arXiv (candidate file)",
+      "query": "core keywords in stat.ME, stat.CO, stat.AP, math.ST, stat.ML, cs.LG",
+      "status": "ok",
+      "results": 22
+    },
+    {
+      "name": "OpenAlex (candidate file)",
+      "query": "citing Box & Hill 1967",
+      "status": "ok",
+      "results": 1
+    },
+    {
+      "name": "OpenAlex (candidate file)",
+      "query": "citing Atkinson & Fedorov 1975a",
+      "status": "ok",
+      "results": 1
+    },
+    {
+      "name": "OpenAlex (candidate file)",
+      "query": "citing Atkinson & Fedorov 1975b",
+      "status": "ok",
+      "results": 1
+    },
+    {
+      "name": "OpenAlex (candidate file)",
+      "query": "citing Hung, Lin & Wu 2023",
+      "status": "ok",
+      "results": 0
+    },
+    {
+      "name": "OpenAlex (candidate file)",
+      "query": "citing the second ring",
+      "status": "ok",
+      "results": 30
+    },
+    {
+      "name": "OpenAlex (candidate file)",
+      "query": "watched authors",
+      "status": "ok",
+      "results": 3
+    },
+    {
+      "name": "Crossref (candidate file)",
+      "query": "new articles in 21 journals since 2026-11-23",
+      "status": "ok",
+      "results": 114
+    },
+    {
+      "name": "arXiv API",
+      "query": "id_list=2611.41247,2612.02634,2612.06880,2612.05908",
+      "status": "ok",
+      "results": 4
+    },
+    {
+      "name": "Crossref",
+      "query": "works/10.1214/aoms/1177706205; works/10.1016/j.compgeo.2026.108926",
+      "status": "ok",
+      "results": 2
+    },
+    {
+      "name": "OpenAlex",
+      "query": "works/doi:10.1214/aoms/1177706205",
+      "status": "ok",
+      "results": 1
+    },
+    {
+      "name": "Web search",
+      "query": "ENAR 2027; SRC 2027; ICML 2027 deadline; SIAM UQ / mODa / DAE 2027",
+      "status": "ok",
+      "results": 4
+    },
+    {
+      "name": "Web",
+      "query": "neurips.cc/Conferences/2026/Dates; icml.cc/Conferences/2027/Dates",
+      "status": "ok",
+      "results": 2
+    }
+  ],
+  "figures_check": {
+    "diagram_check": "rendered with mermaid-cli",
+    "results": [
+      {
+        "kind": "diagram",
+        "where": "Front page item 1",
+        "status": "kept"
+      },
+      {
+        "kind": "diagram",
+        "where": "Front page item 2",
+        "status": "kept"
+      },
+      {
+        "kind": "image",
+        "where": "Front page item 3",
+        "url": "https://arxiv.org/html/2612.06880v1/LIMBO_workflow_editable2.png",
+        "status": "kept"
+      },
+      {
+        "kind": "diagram",
+        "where": "This issue at a glance",
+        "status": "kept"
+      }
+    ]
+  }
+}
