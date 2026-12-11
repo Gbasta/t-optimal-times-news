@@ -1,0 +1,264 @@
+{
+  "date": "2026-12-10",
+  "window": {
+    "from": "2026-12-03",
+    "to": "2026-12-10"
+  },
+  "items": [
+    {
+      "section": "front_page",
+      "title": "Decision-Optimal Experiment Design for Kinetic Process Models: A Regret-Based Framework",
+      "authors": "Diana Wiederschitz, Bendegúz Barnabás Kiss, Edith Alice Kovács, Botond Szilágyi",
+      "year": 2026,
+      "venue": "ChemRxiv",
+      "doi": "10.26434/chemrxiv.15013452/v1",
+      "arxiv": "",
+      "url": "https://doi.org/10.26434/chemrxiv.15013452/v1",
+      "tldr": "D-optimal data can bias simplified kinetic models toward tight, wrong decisions; a regret-derived criterion weights Fisher information by the decision problem.",
+      "why": "Cites Atkinson & Fedorov (1975a) and shows that designing for precision under a wrong model can backfire.",
+      "verified_via": "openalex",
+      "figure": "method sketch"
+    },
+    {
+      "section": "front_page",
+      "title": "Robust Monitoring of Changes in Sequential Bayesian Experimental Design with E-Values",
+      "authors": "Nicola Branchini, Sara Pérez-Vieites",
+      "year": 2026,
+      "venue": "arXiv stat.ML",
+      "doi": "",
+      "arxiv": "2612.14449",
+      "url": "https://arxiv.org/abs/2612.14449",
+      "tldr": "A test for changes in the data-generating process during sequential BED, with type-I error control unaffected by model misspecification, over unbounded sequences.",
+      "why": "Valid inference from adaptively collected data under misspecification is what a stopping rule for sequential discrimination needs.",
+      "verified_via": "arxiv",
+      "figure": "method sketch"
+    },
+    {
+      "section": "front_page",
+      "title": "Spatial Transport Error Models for Addressing Structural Biases in Aerosol Climate Simulations",
+      "authors": "Erik A. Bensen, Victor Alejandro Sanchez, Hamish Gordon, Mikael Kuusela",
+      "year": 2026,
+      "venue": "arXiv stat.AP",
+      "doi": "",
+      "arxiv": "2612.15752",
+      "url": "https://arxiv.org/abs/2612.15752",
+      "tldr": "Simulator error modeled as random spatial transport maps instead of an additive discrepancy; on UKESM1 it fits much better than additive-only approaches.",
+      "why": "A structured, non-additive discrepancy for a misspecified simulator.",
+      "verified_via": "arxiv",
+      "figure": "method sketch"
+    },
+    {
+      "section": "lineage",
+      "title": "Decision-Optimal Experiment Design for Kinetic Process Models: A Regret-Based Framework",
+      "authors": "Diana Wiederschitz, Bendegúz Barnabás Kiss, Edith Alice Kovács, Botond Szilágyi",
+      "year": 2026,
+      "venue": "ChemRxiv",
+      "doi": "10.26434/chemrxiv.15013452/v1",
+      "arxiv": "",
+      "url": "https://doi.org/10.26434/chemrxiv.15013452/v1",
+      "tldr": "Cites Atkinson & Fedorov 1975a (front page).",
+      "why": "",
+      "verified_via": "openalex"
+    },
+    {
+      "section": "lineage",
+      "title": "Prism: Agent-Collaborative Hybrid Cost Model Design for AI Accelerators",
+      "authors": "Boyu Li, Qianyue Cao, Yulong Zu, Jiawei Geng, Zongwei Zhu, Xi Li",
+      "year": 2026,
+      "venue": "arXiv",
+      "doi": "10.48550/arxiv.2612.10324",
+      "arxiv": "2612.10324",
+      "url": "https://arxiv.org/abs/2612.10324",
+      "tldr": "Cites Atkinson & Fedorov 1975b. Hybrid white-box/black-box cost models for accelerator design-space exploration.",
+      "why": "Only the citation links it to discrimination design.",
+      "verified_via": "openalex"
+    },
+    {
+      "section": "authors",
+      "title": "Deco-GPT: Efficient Gaussian Process Models for Computer Experiments with Tensor Outputs",
+      "authors": "Xinlei Zhang, C. Devon Lin, Xinwei Deng",
+      "year": 2026,
+      "venue": "Technometrics",
+      "doi": "10.1080/00401706.2026.2775856",
+      "arxiv": "",
+      "url": "https://doi.org/10.1080/00401706.2026.2775856",
+      "tldr": "An SVD-based GP using tensor unfolding and higher-order SVD for tensor-output computer experiments.",
+      "why": "Watched author Xinwei Deng; emulation for computer experiments.",
+      "verified_via": "crossref"
+    },
+    {
+      "section": "authors",
+      "title": "Information Imbalance Characterises the Sensitivity of Parameter Space Directions from Analysis of Model Sloppiness",
+      "authors": "Yihan Liu, Matthew P. Adams, Antonietta Mira, Christopher Drovandi",
+      "year": 2026,
+      "venue": "arXiv",
+      "doi": "10.48550/arxiv.2612.10777",
+      "arxiv": "2612.10777",
+      "url": "https://arxiv.org/abs/2612.10777",
+      "tldr": "Combines model-sloppiness analysis with information imbalance to choose how many parameter directions explain outputs; the set can change between observation and forecasting intervals.",
+      "why": "Watched author Christopher Drovandi; identifiability and sensitivity.",
+      "verified_via": "arxiv"
+    },
+    {
+      "section": "coming_up",
+      "title": "AISTATS 2027",
+      "authors": "",
+      "year": 2027,
+      "venue": "Montréal",
+      "doi": "",
+      "arxiv": "",
+      "url": "https://aistats.org/aistats2027/dates.html",
+      "tldr": "Decision notifications 20 January 2027; conference 3-6 May 2027, Montréal.",
+      "why": "",
+      "verified_via": "web"
+    },
+    {
+      "section": "classic",
+      "title": "On a Measure of the Information Provided by an Experiment",
+      "authors": "D. V. Lindley",
+      "year": 1956,
+      "venue": "The Annals of Mathematical Statistics 27(4):986-1005",
+      "doi": "10.1214/aoms/1177728069",
+      "arxiv": "",
+      "url": "https://doi.org/10.1214/aoms/1177728069",
+      "tldr": "Values an experiment by the expected Shannon information it provides.",
+      "why": "Expected information gain remains the default utility in Bayesian experimental design.",
+      "verified_via": "crossref"
+    }
+  ],
+  "sources": [
+    {
+      "name": "arXiv (candidate file)",
+      "query": "core keywords in stat.ME, stat.CO, stat.AP, math.ST, stat.ML, cs.LG",
+      "status": "ok",
+      "results": 28
+    },
+    {
+      "name": "OpenAlex (candidate file)",
+      "query": "citing Box & Hill 1967",
+      "status": "ok",
+      "results": 0
+    },
+    {
+      "name": "OpenAlex (candidate file)",
+      "query": "citing Atkinson & Fedorov 1975a",
+      "status": "ok",
+      "results": 1
+    },
+    {
+      "name": "OpenAlex (candidate file)",
+      "query": "citing Atkinson & Fedorov 1975b",
+      "status": "ok",
+      "results": 2
+    },
+    {
+      "name": "OpenAlex (candidate file)",
+      "query": "citing Hung, Lin & Wu 2023",
+      "status": "ok",
+      "results": 0
+    },
+    {
+      "name": "OpenAlex (candidate file)",
+      "query": "citing the second ring",
+      "status": "ok",
+      "results": 26
+    },
+    {
+      "name": "OpenAlex (candidate file)",
+      "query": "watched authors",
+      "status": "ok",
+      "results": 5
+    },
+    {
+      "name": "Crossref (candidate file)",
+      "query": "new articles in 21 journals since 2026-11-26",
+      "status": "ok",
+      "results": 140
+    },
+    {
+      "name": "arXiv HTML figures (candidate file)",
+      "query": "top 15 arXiv candidates",
+      "status": "ok",
+      "results": 8
+    },
+    {
+      "name": "arXiv API",
+      "query": "id_list=2612.14449,2612.15752,2612.11654,2612.10777",
+      "status": "ok",
+      "results": 4
+    },
+    {
+      "name": "arXiv abs",
+      "query": "2612.14449, 2612.15752",
+      "status": "ok",
+      "results": 2
+    },
+    {
+      "name": "OpenAlex",
+      "query": "works/doi:10.26434/chemrxiv.15013452/v1",
+      "status": "ok",
+      "results": 1
+    },
+    {
+      "name": "Crossref",
+      "query": "works/10.1214/aoms/1177728069",
+      "status": "ok",
+      "results": 1
+    },
+    {
+      "name": "Web search",
+      "query": "ENAR 2027 Spring Meeting dates location",
+      "status": "ok",
+      "results": 0
+    },
+    {
+      "name": "Web search",
+      "query": "Spring Research Conference 2027 statistics industry technology",
+      "status": "ok",
+      "results": 0
+    },
+    {
+      "name": "Web search",
+      "query": "SIAM UQ26/UQ28, mODa 2027, AISTATS 2027 dates",
+      "status": "ok",
+      "results": 0
+    },
+    {
+      "name": "aistats.org",
+      "query": "aistats2027/ and aistats2027/dates.html",
+      "status": "ok",
+      "results": 1
+    },
+    {
+      "name": "enar.org",
+      "query": "meetings/spring2027/ and meetings/future.cfm",
+      "status": "failed",
+      "results": 0
+    }
+  ],
+  "figures_check": {
+    "diagram_check": "rendered with mermaid-cli",
+    "results": [
+      {
+        "kind": "diagram",
+        "where": "Front page item 1",
+        "status": "kept"
+      },
+      {
+        "kind": "diagram",
+        "where": "Front page item 2",
+        "status": "kept"
+      },
+      {
+        "kind": "diagram",
+        "where": "Front page item 3",
+        "status": "kept"
+      },
+      {
+        "kind": "diagram",
+        "where": "This issue at a glance",
+        "status": "kept"
+      }
+    ]
+  }
+}

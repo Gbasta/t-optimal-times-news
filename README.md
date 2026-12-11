@@ -5,13 +5,13 @@
 ## Latest issue
 
 <!-- LATEST:START -->
-**[Monday, 7 December 2026](issues/2026/2026-12-07.md)**
+**[Thursday, 10 December 2026](issues/2026/2026-12-10.md)**
 
-Three ways to choose among models: exact worst-case design for categorical computer experiments, neural screening of rival kinetics, and an acquisition rule that seeks out where a mechanism and its correction disagree.
+When the model is wrong, design for the decision, monitor the experiment, and model the error as it actually arises.
 
-- Exact Evaluation and Optimization of the G-Criterion for Categorical Experimental Design: An Integer Programming Approach
-- Physics-constrained neural search for model discrimination and complexity reduction in seed imbibition
-- LIMBO: LLM-Guided Interpretable Mechanism-Calibrated Bayesian Optimization
+- Decision-Optimal Experiment Design for Kinetic Process Models: A Regret-Based Framework
+- Robust Monitoring of Changes in Sequential Bayesian Experimental Design with E-Values
+- Spatial Transport Error Models for Addressing Structural Biases in Aerosol Climate Simulations
 <!-- LATEST:END -->
 
 ## Archive
@@ -19,6 +19,7 @@ Three ways to choose among models: exact worst-case design for categorical compu
 <!-- ARCHIVE:START -->
 | Date | Issue | Data |
 |---|---|---|
+| 2026-12-10 | [Thursday, 10 December 2026](issues/2026/2026-12-10.md) | [data](system/data/2026/2026-12-10.json) |
 | 2026-12-07 | [Monday, 7 December 2026](issues/2026/2026-12-07.md) | [data](system/data/2026/2026-12-07.json) |
 | 2026-11-30 | [Monday, 30 November 2026](issues/2026/2026-11-30.md) | [data](system/data/2026/2026-11-30.json) |
 | 2026-11-28 | [Saturday, 28 November 2026](issues/2026/2026-11-28.md) | [data](system/data/2026/2026-11-28.json) |
