@@ -5,13 +5,13 @@
 ## Latest issue
 
 <!-- LATEST:START -->
-**[Thursday, 10 December 2026](issues/2026/2026-12-10.md)**
+**[Thursday, 17 December 2026](issues/2026/2026-12-17.md)**
 
-When the model is wrong, design for the decision, monitor the experiment, and model the error as it actually arises.
+Designing for what the model will be used for: prediction of a field, a diagnostic band, or a law shared across simulators that disagree.
 
-- Decision-Optimal Experiment Design for Kinetic Process Models: A Regret-Based Framework
-- Robust Monitoring of Changes in Sequential Bayesian Experimental Design with E-Values
-- Spatial Transport Error Models for Addressing Structural Biases in Aerosol Climate Simulations
+- Optimal Sampling Designs for Spatio-Temporal Prediction
+- Optimal Design for Confidence and Reference Bands in Linear Mixed Models with application to a calibration experiment in ophthalmology
+- Bayesian Agentic Equation Discovery for Marginalizing over Uncertain Subgrid Physics
 <!-- LATEST:END -->
 
 ## Archive
@@ -19,6 +19,7 @@ When the model is wrong, design for the decision, monitor the experiment, and mo
 <!-- ARCHIVE:START -->
 | Date | Issue | Data |
 |---|---|---|
+| 2026-12-17 | [Thursday, 17 December 2026](issues/2026/2026-12-17.md) | [data](system/data/2026/2026-12-17.json) |
 | 2026-12-10 | [Thursday, 10 December 2026](issues/2026/2026-12-10.md) | [data](system/data/2026/2026-12-10.json) |
 | 2026-12-07 | [Monday, 7 December 2026](issues/2026/2026-12-07.md) | [data](system/data/2026/2026-12-07.json) |
 | 2026-11-30 | [Monday, 30 November 2026](issues/2026/2026-11-30.md) | [data](system/data/2026/2026-11-30.json) |

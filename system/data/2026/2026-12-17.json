@@ -1,0 +1,304 @@
+{
+  "date": "2026-12-17",
+  "window": {
+    "from": "2026-12-10",
+    "to": "2026-12-17"
+  },
+  "items": [
+    {
+      "section": "front_page",
+      "title": "Optimal Sampling Designs for Spatio-Temporal Prediction",
+      "authors": "Holger Dette, Robin Solinus",
+      "year": 2026,
+      "venue": "arXiv stat.ME",
+      "doi": "10.48550/arxiv.2612.18430",
+      "arxiv": "2612.18430",
+      "url": "https://arxiv.org/abs/2612.18430",
+      "tldr": "Integrated and maximin MSE criteria for predicting spatio-temporal processes; with separable covariances and no noise, designs factorise into explicit spatial and temporal parts.",
+      "why": "Dette's optimal designs for prediction, with compound criteria for unknown covariance parameters: a template for choosing emulator runs before discriminating simulators.",
+      "verified_via": "arxiv",
+      "figure": "https://arxiv.org/html/2612.18430v1/figures/3x3compound_plot.png"
+    },
+    {
+      "section": "front_page",
+      "title": "Optimal Design for Confidence and Reference Bands in Linear Mixed Models with application to a calibration experiment in ophthalmology",
+      "authors": "Maryna Prus, Lenka Filová, Rainer Schwabe",
+      "year": 2026,
+      "venue": "arXiv stat.ME",
+      "doi": "",
+      "arxiv": "2612.18554",
+      "url": "https://arxiv.org/abs/2612.18554",
+      "tldr": "A design criterion for calibration studies in linear mixed models that targets diagnostic-test performance through confidence and reference bands; illustrated on visual-field testing.",
+      "why": "Optimal design aimed at a fitted model's downstream use, not parameter precision; 'calibration' here is a healthy-reference study, not simulator calibration.",
+      "verified_via": "arxiv",
+      "figure": "method sketch"
+    },
+    {
+      "section": "front_page",
+      "title": "Bayesian Agentic Equation Discovery for Marginalizing over Uncertain Subgrid Physics",
+      "authors": "Chinmay Ambasht, Digvijay Wadekar, Shivam Pandey",
+      "year": 2026,
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv": "2612.25370",
+      "url": "https://arxiv.org/abs/2612.25370",
+      "tldr": "An LLM agent proposes analytic equations; a hierarchical empirical Bayes model splits shared from simulator-specific coefficients; equations are ranked by held-out predictive evidence.",
+      "why": "Several simulators, none ground truth; rather than picking a winner, it models which coefficients differ across simulators, a contrast to closest-simulator selection.",
+      "verified_via": "arxiv",
+      "figure": "https://arxiv.org/html/2612.25370v1/heldout_losses_heatmap_v4.png"
+    },
+    {
+      "section": "lineage",
+      "title": "Robust discrimination of dense-plasma screening models through finite-core X-ray absorption spectroscopy",
+      "authors": "Salah Boulaaras",
+      "year": 2026,
+      "venue": "High Energy Density Physics",
+      "doi": "10.1016/j.hedp.2026.101357",
+      "arxiv": "",
+      "url": "https://doi.org/10.1016/j.hedp.2026.101357",
+      "tldr": "Cites Atkinson & Fedorov 1975a; no abstract available, described from the title only.",
+      "why": "",
+      "verified_via": "openalex"
+    },
+    {
+      "section": "authors",
+      "title": "Q-MORBO-Mix: A Hybrid Quantum-Classical, GPU-Accelerated Framework for High-Dimensional, Low-Data, Mixed-Variable Multi-Objective Bayesian Optimization",
+      "authors": "Shang-Chih Lin, Ray-Bing Chen, Chih-Yung Wu",
+      "year": 2026,
+      "venue": "arXiv cs.LG",
+      "doi": "",
+      "arxiv": "2612.26494",
+      "url": "https://arxiv.org/abs/2612.26494",
+      "tldr": "Multi-objective Bayesian optimization for expensive mixed-variable simulations and computer experiments with tight budgets.",
+      "why": "Watched author Ray-Bing Chen (statistics affiliation confirmed in the arXiv HTML).",
+      "verified_via": "arxiv"
+    },
+    {
+      "section": "authors",
+      "title": "LaMPDGP: Latent MAP Deep Gaussian Processes",
+      "authors": "Chun-Yi Chang, Chih-Li Sung",
+      "year": 2026,
+      "venue": "CRAN",
+      "doi": "10.32614/cran.package.lampdgp",
+      "arxiv": "",
+      "url": "https://doi.org/10.32614/cran.package.lampdgp",
+      "tldr": "Two-layer deep GP fitting and prediction with MAP estimation of the latent layer and kernel parameters.",
+      "why": "Watched author Chih-Li Sung; emulation tool.",
+      "verified_via": "openalex"
+    },
+    {
+      "section": "authors",
+      "title": "Amortised Multifidelity Neural Posterior Estimation via Stochastic Residual Correction",
+      "authors": "Thanh-Long Vu, Minh Long Nguyen, Huy-Nhat-Minh Nguyen, Christopher Drovandi, David James Warne",
+      "year": 2026,
+      "venue": "arXiv",
+      "doi": "10.48550/arxiv.2612.23451",
+      "arxiv": "2612.23451",
+      "url": "https://arxiv.org/abs/2612.23451",
+      "tldr": "Multifidelity NPE for coupled low- and high-fidelity stochastic simulators.",
+      "why": "Watched author Christopher Drovandi; simulation-based inference.",
+      "verified_via": "openalex"
+    },
+    {
+      "section": "authors",
+      "title": "Robustifying Approximate Bayesian Computation",
+      "authors": "Chaya Weerasinghe, Rubén Loaiza-Maya, Christopher Drovandi, David T. Frazier",
+      "year": 2026,
+      "venue": "Journal of Computational and Graphical Statistics",
+      "doi": "10.1080/10618600.2026.2748043",
+      "arxiv": "",
+      "url": "https://doi.org/10.1080/10618600.2026.2748043",
+      "tldr": "An ABC approach robust to model misspecification.",
+      "why": "Watched author Christopher Drovandi; inference under misspecification.",
+      "verified_via": "openalex"
+    },
+    {
+      "section": "just_happened",
+      "title": "NeurIPS 2026",
+      "authors": "",
+      "year": 2026,
+      "venue": "Sydney (main), Atlanta and Paris satellites",
+      "doi": "",
+      "arxiv": "",
+      "url": "https://neurips.cc/Conferences/2026/Dates",
+      "tldr": "Ran 6-12 December 2026; satellites 9-13 December.",
+      "why": "",
+      "verified_via": "web"
+    },
+    {
+      "section": "coming_up",
+      "title": "ICML 2027 submission deadlines",
+      "authors": "",
+      "year": 2027,
+      "venue": "ICML",
+      "doi": "",
+      "arxiv": "",
+      "url": "https://icml.cc/Conferences/2027/Dates",
+      "tldr": "Abstracts due 14 January 2027, full papers 22 January 2027 (AoE).",
+      "why": "",
+      "verified_via": "web"
+    },
+    {
+      "section": "classic",
+      "title": "Design and Analysis of Computer Experiments",
+      "authors": "Jerome Sacks, William J. Welch, Toby J. Mitchell, Henry P. Wynn",
+      "year": 1989,
+      "venue": "Statistical Science 4(4):409-423",
+      "doi": "10.1214/ss/1177012413",
+      "arxiv": "",
+      "url": "https://doi.org/10.1214/ss/1177012413",
+      "tldr": "Models deterministic code output as a realization of a stochastic process, giving a statistical basis for designing inputs for efficient prediction.",
+      "why": "",
+      "verified_via": "crossref"
+    }
+  ],
+  "sources": [
+    {
+      "name": "arXiv (candidate script)",
+      "query": "core keywords in stat.ME, stat.CO, stat.AP, math.ST, stat.ML, cs.LG",
+      "status": "ok",
+      "results": 38
+    },
+    {
+      "name": "OpenAlex (candidate script)",
+      "query": "citing Box & Hill 1967",
+      "status": "ok",
+      "results": 0
+    },
+    {
+      "name": "OpenAlex (candidate script)",
+      "query": "citing Atkinson & Fedorov 1975a",
+      "status": "ok",
+      "results": 1
+    },
+    {
+      "name": "OpenAlex (candidate script)",
+      "query": "citing Atkinson & Fedorov 1975b",
+      "status": "ok",
+      "results": 0
+    },
+    {
+      "name": "OpenAlex (candidate script)",
+      "query": "citing Hung, Lin & Wu 2023",
+      "status": "ok",
+      "results": 0
+    },
+    {
+      "name": "OpenAlex (candidate script)",
+      "query": "citing the second ring",
+      "status": "ok",
+      "results": 33
+    },
+    {
+      "name": "OpenAlex (candidate script)",
+      "query": "watched authors",
+      "status": "ok",
+      "results": 8
+    },
+    {
+      "name": "Crossref (candidate script)",
+      "query": "21 journals since 2026-12-03",
+      "status": "ok",
+      "results": 144
+    },
+    {
+      "name": "arXiv abstract pages",
+      "query": "2612.18430, 2612.18554, 2612.25370",
+      "status": "ok",
+      "results": 3
+    },
+    {
+      "name": "arXiv HTML",
+      "query": "2612.26494v1 author affiliations",
+      "status": "ok",
+      "results": 1
+    },
+    {
+      "name": "OpenAlex",
+      "query": "works/doi:10.1016/j.hedp.2026.101357",
+      "status": "ok",
+      "results": 1
+    },
+    {
+      "name": "Crossref",
+      "query": "works/10.1016/j.hedp.2026.101357",
+      "status": "ok",
+      "results": 1
+    },
+    {
+      "name": "Crossref",
+      "query": "works/10.1214/ss/1177012413",
+      "status": "ok",
+      "results": 1
+    },
+    {
+      "name": "Project Euclid",
+      "query": "Sacks et al. 1989 abstract page",
+      "status": "ok",
+      "results": 1
+    },
+    {
+      "name": "Web search",
+      "query": "ENAR 2027 spring meeting (two queries)",
+      "status": "ok",
+      "results": 0
+    },
+    {
+      "name": "Web search",
+      "query": "2027 Spring Research Conference SRC dates",
+      "status": "ok",
+      "results": 1
+    },
+    {
+      "name": "Web search + icml.cc",
+      "query": "ICML 2027 dates",
+      "status": "ok",
+      "results": 1
+    },
+    {
+      "name": "Web search",
+      "query": "NeurIPS 2026 dates location",
+      "status": "ok",
+      "results": 1
+    },
+    {
+      "name": "enar.org",
+      "query": "meetings/future.cfm",
+      "status": "failed",
+      "results": 0
+    },
+    {
+      "name": "imstat.org",
+      "query": "?p=27074 (JRC 2027 listing)",
+      "status": "failed",
+      "results": 0
+    }
+  ],
+  "figures_check": {
+    "diagram_check": "rendered with mermaid-cli",
+    "results": [
+      {
+        "kind": "image",
+        "where": "Front page item 1",
+        "url": "https://arxiv.org/html/2612.18430v1/figures/3x3compound_plot.png",
+        "status": "kept"
+      },
+      {
+        "kind": "diagram",
+        "where": "Front page item 2",
+        "status": "kept"
+      },
+      {
+        "kind": "image",
+        "where": "Front page item 3",
+        "url": "https://arxiv.org/html/2612.25370v1/heldout_losses_heatmap_v4.png",
+        "status": "kept"
+      },
+      {
+        "kind": "diagram",
+        "where": "This issue at a glance",
+        "status": "kept"
+      }
+    ]
+  }
+}
