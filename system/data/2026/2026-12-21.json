@@ -1,0 +1,242 @@
+{
+  "date": "2026-12-21",
+  "window": {
+    "from": "2026-12-14",
+    "to": "2026-12-21"
+  },
+  "items": [
+    {
+      "section": "front_page",
+      "title": "Profile likelihood-based sequential design with early stopping for measurement times in nonlinear differential equation models",
+      "authors": "Julian Wäsche, Christiane Fuchs",
+      "year": 2026,
+      "venue": "arXiv stat.ME",
+      "doi": "",
+      "arxiv": "2612.31013",
+      "url": "https://arxiv.org/abs/2612.31013",
+      "tldr": "Sequential choice of ODE measurement times using profile-likelihood criteria instead of Fisher information, with a stopping rule; compared with D-optimal design on logistic growth.",
+      "why": "",
+      "verified_via": "arxiv",
+      "figure": "https://arxiv.org/html/2612.31013v1/Figure_2.png"
+    },
+    {
+      "section": "front_page",
+      "title": "Admissible-set physics: certified prediction and experiment design without model selection",
+      "authors": "Altaf Ahmad Lone, R. T. Durai Prabhakaran, Xiaoying Zhuang, Timon Rabczuk",
+      "year": 2026,
+      "venue": "arXiv",
+      "doi": "10.48550/arxiv.2612.28649",
+      "arxiv": "2612.28649",
+      "url": "https://arxiv.org/abs/2612.28649",
+      "tldr": "Keeps every description consistent with the tests; a prediction is the exact range over that set, and experiments are ranked by worst-case leftover uncertainty.",
+      "why": "A set of admissible models instead of one selected winner.",
+      "verified_via": "arxiv",
+      "figure": "method sketch"
+    },
+    {
+      "section": "front_page",
+      "title": "Hierarchical Bayesian Calibration of Low-Fidelity Models with Physics-Informed Gaussian Process Priors",
+      "authors": "Michail Spitieris, Ingelin Steinsland",
+      "year": 2026,
+      "venue": "arXiv stat.ME",
+      "doi": "10.48550/arxiv.2612.29251",
+      "arxiv": "2612.29251",
+      "url": "https://arxiv.org/abs/2612.29251",
+      "tldr": "Each related system gets a low-fidelity model plus a GP discrepancy; pooling across the population sharpens weakly identified physical parameters (31-70% narrower intervals in simulations).",
+      "why": "A per-system GP discrepancy that stays identifiable by sharing structure.",
+      "verified_via": "arxiv",
+      "figure": "method sketch"
+    },
+    {
+      "section": "lineage",
+      "title": "A precision limit for distinguishing Arrhenius prefactors",
+      "authors": "Adam Anthony Rogers",
+      "year": 2026,
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.25307262",
+      "arxiv": "",
+      "url": "https://doi.org/10.5281/zenodo.25307262",
+      "tldr": "Cites Atkinson & Fedorov 1975a. Least-squares selector between two rate laws with smallest worst-case error; resolution bound over fixed temperature designs.",
+      "why": "",
+      "verified_via": "openalex"
+    },
+    {
+      "section": "lineage",
+      "title": "Choosing a measurement for transfer prediction in modular acoustic resonators",
+      "authors": "Nazeeh Abdul-Hadi",
+      "year": 2026,
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.25341489",
+      "arxiv": "",
+      "url": "https://doi.org/10.5281/zenodo.25341489",
+      "tldr": "Cites Atkinson & Fedorov 1975a. One-measurement experiment to separate two neck-length laws.",
+      "why": "",
+      "verified_via": "openalex"
+    },
+    {
+      "section": "lineage",
+      "title": "Higher-order gravitational response and predictive identifiability in a coupled condensate–mediator model",
+      "authors": "Alexander Sheridan Figus MacLeod",
+      "year": 2026,
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.25418418",
+      "arxiv": "",
+      "url": "https://doi.org/10.5281/zenodo.25418418",
+      "tldr": "Cites Atkinson & Fedorov 1975b. Can a density response distinguish a propagating mediator from a reduced description?",
+      "why": "",
+      "verified_via": "openalex"
+    },
+    {
+      "section": "lineage",
+      "title": "Beyond Human Comprehension: Experimental Feedback and Scientific Trust in AI-Assisted Science",
+      "authors": "Bernd von Mallinckrodt",
+      "year": 2026,
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.25188848",
+      "arxiv": "",
+      "url": "https://doi.org/10.5281/zenodo.25188848",
+      "tldr": "Cites Box & Hill 1967 and Atkinson & Fedorov 1975a. Perspective paper on trust in AI-assisted science via experimental feedback.",
+      "why": "",
+      "verified_via": "openalex"
+    },
+    {
+      "section": "coming_up",
+      "title": "ICML 2027 submission deadlines",
+      "authors": "",
+      "year": 2027,
+      "venue": "ICML",
+      "doi": "",
+      "arxiv": "",
+      "url": "https://icml.cc/Conferences/2027/Dates",
+      "tldr": "Abstracts 14 Jan 2027, full papers 22 Jan 2027 (AoE); main conference 2-4 Aug.",
+      "why": "",
+      "verified_via": "web"
+    },
+    {
+      "section": "coming_up",
+      "title": "JSM 2027 contributed abstracts",
+      "authors": "",
+      "year": 2027,
+      "venue": "JSM",
+      "doi": "",
+      "arxiv": "",
+      "url": "https://ww2.amstat.org/meetings/jsm/2027/submissions.cfm",
+      "tldr": "JSM 8-12 Aug 2027; contributed abstracts close 1 Feb 2027, 11:59 pm ET.",
+      "why": "",
+      "verified_via": "web"
+    },
+    {
+      "section": "classic",
+      "title": "Bayesian Experimental Design: A Review",
+      "authors": "Kathryn Chaloner, Isabella Verdinelli",
+      "year": 1995,
+      "venue": "Statistical Science 10(3):273-304",
+      "doi": "10.1214/ss/1177009939",
+      "arxiv": "",
+      "url": "https://doi.org/10.1214/ss/1177009939",
+      "tldr": "Unified decision-theoretic view of Bayesian design for linear and nonlinear problems.",
+      "why": "Background for today's nonlinear sequential design paper.",
+      "verified_via": "crossref"
+    }
+  ],
+  "sources": [
+    {
+      "name": "arXiv (candidate script)",
+      "query": "core keywords in stat.ME, stat.CO, stat.AP, math.ST, stat.ML, cs.LG",
+      "status": "ok",
+      "results": 25
+    },
+    {
+      "name": "OpenAlex (candidate script)",
+      "query": "citing Box & Hill 1967",
+      "status": "ok",
+      "results": 1
+    },
+    {
+      "name": "OpenAlex (candidate script)",
+      "query": "citing Atkinson & Fedorov 1975a",
+      "status": "ok",
+      "results": 4
+    },
+    {
+      "name": "OpenAlex (candidate script)",
+      "query": "citing Atkinson & Fedorov 1975b",
+      "status": "ok",
+      "results": 1
+    },
+    {
+      "name": "OpenAlex (candidate script)",
+      "query": "citing Hung, Lin & Wu 2023",
+      "status": "ok",
+      "results": 0
+    },
+    {
+      "name": "OpenAlex (candidate script)",
+      "query": "citing the second ring",
+      "status": "ok",
+      "results": 37
+    },
+    {
+      "name": "OpenAlex (candidate script)",
+      "query": "watched authors",
+      "status": "ok",
+      "results": 6
+    },
+    {
+      "name": "Crossref (candidate script)",
+      "query": "21 seed journals since 2026-12-07",
+      "status": "ok",
+      "results": 150
+    },
+    {
+      "name": "arXiv abstract pages",
+      "query": "2612.31013, 2612.29251, 2612.28649",
+      "status": "ok",
+      "results": 3
+    },
+    {
+      "name": "Crossref",
+      "query": "works/10.1214/ss/1177009939",
+      "status": "ok",
+      "results": 1
+    },
+    {
+      "name": "Web search",
+      "query": "SRC 2027; ENAR 2027; JSM 2027; SIAM UQ / mODa / DAE 2027",
+      "status": "ok",
+      "results": 4
+    },
+    {
+      "name": "Web fetch",
+      "query": "icml.cc/Conferences/2027/Dates; ww2.amstat.org/meetings/jsm/2027/submissions.cfm",
+      "status": "ok",
+      "results": 2
+    }
+  ],
+  "figures_check": {
+    "diagram_check": "rendered with mermaid-cli",
+    "results": [
+      {
+        "kind": "image",
+        "where": "Front page item 1",
+        "url": "https://arxiv.org/html/2612.31013v1/Figure_2.png",
+        "status": "kept"
+      },
+      {
+        "kind": "diagram",
+        "where": "Front page item 2",
+        "status": "kept"
+      },
+      {
+        "kind": "diagram",
+        "where": "Front page item 3",
+        "status": "kept"
+      },
+      {
+        "kind": "diagram",
+        "where": "This issue at a glance",
+        "status": "kept"
+      }
+    ]
+  }
+}
