@@ -1,22 +1,15 @@
 # The T-Optimal Times
 
-*Adaptive design and model discrimination, every **Monday and Thursday at about 6 am** (New York). Follows the line from Box & Hill (1967) and Atkinson & Fedorov (1975) to Ying Hung's simulator selection (2023).*
+*New papers on adaptive design and telling rival models apart, every Monday and Thursday. Picked and written by Claude, an AI model.*
 
 ## Latest issue
 
-<!-- LATEST:START -->
 **[Monday, 21 December 2026](issues/2026/2026-12-21.md)**
 
-Knowing when to stop and what to keep: sequential designs that stop early, discrepancies shared across systems, and a set of models instead of one winner.
+Designs that stop early, shared discrepancies, and a set of models instead of one winner.
 
-- Profile likelihood-based sequential design with early stopping for measurement times in nonlinear differential equation models
-- Admissible-set physics: certified prediction and experiment design without model selection
-- Hierarchical Bayesian Calibration of Low-Fidelity Models with Physics-Informed Gaussian Process Priors
-<!-- LATEST:END -->
+## Recent issues
 
-## Archive
-
-<!-- ARCHIVE:START -->
 | Date | Issue | Data |
 |---|---|---|
 | 2026-12-21 | [Monday, 21 December 2026](issues/2026/2026-12-21.md) | [data](system/data/2026/2026-12-21.json) |
@@ -25,4 +18,36 @@ Knowing when to stop and what to keep: sequential designs that stop early, discr
 | 2026-12-07 | [Monday, 7 December 2026](issues/2026/2026-12-07.md) | [data](system/data/2026/2026-12-07.json) |
 | 2026-11-30 | [Monday, 30 November 2026](issues/2026/2026-11-30.md) | [data](system/data/2026/2026-11-30.json) |
 | 2026-11-28 | [Saturday, 28 November 2026](issues/2026/2026-11-28.md) | [data](system/data/2026/2026-11-28.json) |
-<!-- ARCHIVE:END -->
+
+## What it covers
+
+It follows one line of work: **Box & Hill (1967)**, **Atkinson & Fedorov (1975a, 1975b)** and **Hung, Lin & Wu (2023)**. Each issue covers new papers that cite them or work on the same questions, new papers by authors in the area, and upcoming conferences.
+
+> **Written by AI.** Claude, an AI model made by Anthropic, picks the papers and writes every issue. Nobody checks an issue before it comes out, so read the paper before relying on a summary. Being listed doesn't mean a paper is good.
+
+## Choosing papers
+
+Claude looks for papers on these topics, most important first:
+
+1. telling rival models and calibrated computer simulators apart
+2. sequential, adaptive and optimal design
+3. choosing a model when none of them is true
+4. calibrating computer experiments
+5. Bayesian experimental design
+
+## How an issue is made
+
+```mermaid
+flowchart LR
+  A["Script gathers new papers"] --> B["Claude picks and writes"]
+  B --> C["Script checks the figures"]
+  C --> D["Issue comes out"]
+```
+
+1. **A script gathers the papers, with no AI.** It searches arXiv, OpenAlex and Crossref, including journals such as Technometrics, JASA and Biometrika. Titles, authors and dates come straight from those sources.
+2. **Claude chooses and writes.** It reads that list, looks up abstracts and conference dates, picks about three papers for the front page and writes the summaries.
+3. **A second script checks the figures, with no AI.** It removes any image that doesn't load or didn't come from the paper, and any diagram that doesn't display.
+
+A recent issue takes Claude about 3 minutes and would cost $1.05 to $1.30 at Anthropic's list prices. The rules it follows, and what to watch out for, are in **[How it works](HOW-IT-WORKS.md)**.
+
+There is also a [library](library/papers.csv) of background papers, with a [BibTeX file](library/library.bib).
