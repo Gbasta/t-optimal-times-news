@@ -25,6 +25,15 @@ The first three sections are a shortened version of the instructions Claude gets
 
 A script with no AI removes figures that don't load or weren't on the paper's list, and diagrams that don't display.
 
+## Closer look
+
+An issue can also end with a closer look at one of its front-page papers. The owner of this page asks for it, reads it, and decides whether to publish it.
+
+- One Claude reads the full text and raises up to three concerns, about the paper and never about its authors.
+- A second Claude defends the paper. Concerns it can answer are corrected or dropped.
+- A script checks that every quote is really in the paper.
+- The agents can't see the figures, and a concern can still be wrong.
+
 ## What to watch out for
 
 - **No script checks the wording.** Claude is told to leave out anything it can't support, but only the figures are checked automatically.

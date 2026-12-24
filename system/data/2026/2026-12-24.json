@@ -1,0 +1,261 @@
+{
+  "date": "2026-12-24",
+  "window": {
+    "from": "2026-12-17",
+    "to": "2026-12-24"
+  },
+  "items": [
+    {
+      "section": "front_page",
+      "title": "CREDO-AI: A Regime-Aware Framework for Qualified Engineering Equation Discovery and Active Model Discrimination",
+      "authors": "Parisa Tayerani, Serena L. Green, Mahmood Mousavi",
+      "year": 2026,
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv": "2612.38265",
+      "url": "https://arxiv.org/abs/2612.38265",
+      "tldr": "Closed-loop framework treating law identification, regime inference, qualification, verification and model discrimination as one inference problem; each law gets an Equation Passport with regime map, qualified domain, calibrated uncertainty and a next discriminating experiment. Four regimes on Nikuradse data, unseen-pipe error 1.18%, 3.2-4.8x lower out-of-domain error on synthetic two-regime laws; only matches baselines without sharp regimes; conformal coverage 85.5% vs nominal 90%.",
+      "why": "",
+      "verified_via": "arxiv",
+      "figure": "https://arxiv.org/html/2612.38265v1/Fig6.png"
+    },
+    {
+      "section": "front_page",
+      "title": "Robust Bayesian Inference for ODE Models using Energy Score Informed Power Posteriors",
+      "authors": "Jiamin Xu, TrungTin Nguyen, David T. Frazier, Jennifer A. Flegg, Christopher Drovandi",
+      "year": 2026,
+      "venue": "arXiv",
+      "doi": "10.48550/arxiv.2612.36915",
+      "arxiv": "2612.36915",
+      "url": "https://arxiv.org/abs/2612.36915",
+      "tldr": "Chooses the power-posterior temperature minimizing the energy score between posterior predictive and data; one SMC run gives all tempered posteriors. Proof for a Gaussian location model with understated variance; wider, better-covering intervals on Lotka-Volterra and FitzHugh-Nagumo; better forward predictions on a malaria model.",
+      "why": "",
+      "verified_via": "arxiv",
+      "figure": "method sketch"
+    },
+    {
+      "section": "front_page",
+      "title": "CRPS-Based Targeted Sequential Design with Application in Chemical Space",
+      "authors": "Lea Friedli, Athénaïs Gautier, Anna Broccard, David Ginsbourger",
+      "year": 2026,
+      "venue": "Journal of Computational and Graphical Statistics",
+      "doi": "10.1080/10618600.2026.2735893",
+      "arxiv": "2503.11250",
+      "url": "https://doi.org/10.1080/10618600.2026.2735893",
+      "tldr": "GP-based sequential design of real and computer experiments aiming for accuracy within a predefined response range, with acquisition functions built from the threshold-weighted CRPS (pointwise and integral criteria, two weighting measures); reports improved performance over competitors.",
+      "why": "",
+      "verified_via": "crossref",
+      "figure": "method sketch"
+    },
+    {
+      "section": "lineage",
+      "title": "CREDO-AI: A Regime-Aware Framework for Qualified Engineering Equation Discovery and Active Model Discrimination",
+      "authors": "Parisa Tayerani, Serena L. Green, Mahmood Mousavi",
+      "year": 2026,
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv": "2612.38265",
+      "url": "https://arxiv.org/abs/2612.38265",
+      "tldr": "Cites Box & Hill 1967; on the front page.",
+      "why": "",
+      "verified_via": "openalex"
+    },
+    {
+      "section": "lineage",
+      "title": "Designing Experiments for Hypotheses Not Yet Proposed: The Exact Joint Information Frontier of Open-World Experimental Design",
+      "authors": "李子轩",
+      "year": 2026,
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.25504026",
+      "arxiv": "",
+      "url": "https://doi.org/10.5281/zenodo.25504026",
+      "tldr": "Cites A&F 1975a. Argues sequential discrimination designs (T-optimal, Chernoff, Track-and-Stop) leave blind spots beyond the known rivals; self-archived.",
+      "why": "",
+      "verified_via": "openalex"
+    },
+    {
+      "section": "lineage",
+      "title": "Minimax Sampling of Pressure Decay in Heterogeneous Carbon Nanotube Membranes",
+      "authors": "Harshil Perla",
+      "year": 2026,
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.25510111",
+      "arxiv": "",
+      "url": "https://doi.org/10.5281/zenodo.25510111",
+      "tldr": "Cites A&F 1975b. Three-length test with one sampling time per specimen to distinguish a nanotube mixture from a linearly varying-resistance membrane.",
+      "why": "",
+      "verified_via": "openalex"
+    },
+    {
+      "section": "lineage",
+      "title": "Differential Metrology with Null Channels: Newton's Constant G, Cavity Resonances, and Micropolar Memory",
+      "authors": "Louis Robert Bouille",
+      "year": 2026,
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.25506472",
+      "arxiv": "",
+      "url": "https://doi.org/10.5281/zenodo.25506472",
+      "tldr": "Cites A&F 1975a. Metrology of source-mass density gradients mimicking a change in G; not a design method.",
+      "why": "",
+      "verified_via": "openalex"
+    },
+    {
+      "section": "coming_up",
+      "title": "ENAR 2027 Spring Meeting",
+      "authors": "",
+      "year": 2027,
+      "venue": "Boston Marriott Copley Place, Boston",
+      "doi": "",
+      "arxiv": "",
+      "url": "https://www.enar.org/meetings/spring2027/Registration_Details.cfm",
+      "tldr": "14-17 March 2027.",
+      "why": "",
+      "verified_via": "web"
+    },
+    {
+      "section": "coming_up",
+      "title": "ICML 2027 deadlines",
+      "authors": "",
+      "year": 2027,
+      "venue": "ICML",
+      "doi": "",
+      "arxiv": "",
+      "url": "https://icml.cc/Conferences/2027/Dates",
+      "tldr": "Abstracts 14 Jan 2027, full papers 22 Jan 2027 (AoE); main conference 2-4 Aug 2027.",
+      "why": "",
+      "verified_via": "web"
+    },
+    {
+      "section": "coming_up",
+      "title": "JSM 2027 contributed abstracts",
+      "authors": "",
+      "year": 2027,
+      "venue": "JSM",
+      "doi": "",
+      "arxiv": "",
+      "url": "https://ww2.amstat.org/meetings/jsm/2027/submissions.cfm",
+      "tldr": "Deadline 1 Feb 2027, 11:59 pm ET; meeting 8-12 Aug 2027.",
+      "why": "",
+      "verified_via": "web"
+    },
+    {
+      "section": "classic",
+      "title": "Bayesian Calibration of Computer Models",
+      "authors": "Marc C. Kennedy, Anthony O'Hagan",
+      "year": 2001,
+      "venue": "Journal of the Royal Statistical Society Series B 63(3):425-464",
+      "doi": "10.1111/1467-9868.00294",
+      "arxiv": "",
+      "url": "https://doi.org/10.1111/1467-9868.00294",
+      "tldr": "Bayesian calibration of computer codes accounting for all uncertainty and correcting for model inadequacy.",
+      "why": "",
+      "verified_via": "crossref"
+    }
+  ],
+  "sources": [
+    {
+      "name": "arXiv (candidate script)",
+      "query": "core keywords in stat.ME, stat.CO, stat.AP, math.ST, stat.ML, cs.LG",
+      "status": "ok",
+      "results": 20
+    },
+    {
+      "name": "OpenAlex (candidate script)",
+      "query": "citing Box & Hill 1967",
+      "status": "ok",
+      "results": 2
+    },
+    {
+      "name": "OpenAlex (candidate script)",
+      "query": "citing Atkinson & Fedorov 1975a",
+      "status": "ok",
+      "results": 2
+    },
+    {
+      "name": "OpenAlex (candidate script)",
+      "query": "citing Atkinson & Fedorov 1975b",
+      "status": "ok",
+      "results": 2
+    },
+    {
+      "name": "OpenAlex (candidate script)",
+      "query": "citing Hung, Lin & Wu 2023",
+      "status": "ok",
+      "results": 0
+    },
+    {
+      "name": "OpenAlex (candidate script)",
+      "query": "citing the second ring",
+      "status": "ok",
+      "results": 40
+    },
+    {
+      "name": "OpenAlex (candidate script)",
+      "query": "watched authors",
+      "status": "ok",
+      "results": 10
+    },
+    {
+      "name": "Crossref (candidate script)",
+      "query": "21 journals since 2026-12-10",
+      "status": "ok",
+      "results": 117
+    },
+    {
+      "name": "arXiv figures (candidate script)",
+      "query": "HTML versions of top arXiv candidates",
+      "status": "ok",
+      "results": 6
+    },
+    {
+      "name": "arXiv API",
+      "query": "ti:CRPS AND ti:sequential design",
+      "status": "ok",
+      "results": 1
+    },
+    {
+      "name": "Crossref",
+      "query": "works/10.1080/10618600.2026.2735893; works/10.1111/1467-9868.00294",
+      "status": "ok",
+      "results": 2
+    },
+    {
+      "name": "OpenAlex",
+      "query": "works/W1973333099 abstract",
+      "status": "ok",
+      "results": 1
+    },
+    {
+      "name": "Web search",
+      "query": "conference dates (SRC 2027, SIAM UQ, ENAR 2027)",
+      "status": "ok",
+      "results": 3
+    }
+  ],
+  "figures_check": {
+    "diagram_check": "rendered with mermaid-cli",
+    "results": [
+      {
+        "kind": "image",
+        "where": "Front page item 1",
+        "url": "https://arxiv.org/html/2612.38265v1/Fig6.png",
+        "status": "kept"
+      },
+      {
+        "kind": "diagram",
+        "where": "Front page item 2",
+        "status": "kept"
+      },
+      {
+        "kind": "diagram",
+        "where": "Front page item 3",
+        "status": "kept"
+      },
+      {
+        "kind": "diagram",
+        "where": "This issue at a glance",
+        "status": "kept"
+      }
+    ]
+  }
+}

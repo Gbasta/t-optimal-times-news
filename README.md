@@ -4,20 +4,22 @@
 
 ## Latest issue
 
-**[Monday, 21 December 2026](issues/2026/2026-12-21.md)**
+**[Thursday, 24 December 2026](issues/2026/2026-12-24.md)**
 
-Designs that stop early, shared discrepancies, and a set of models instead of one winner.
+Laws with stated limits, posteriors tempered for misfit, and designs aimed at a target range.
 
 ## Recent issues
 
 | Date | Issue | Data |
 |---|---|---|
+| 2026-12-24 | [Thursday, 24 December 2026](issues/2026/2026-12-24.md) | [data](system/data/2026/2026-12-24.json) |
 | 2026-12-21 | [Monday, 21 December 2026](issues/2026/2026-12-21.md) | [data](system/data/2026/2026-12-21.json) |
 | 2026-12-17 | [Thursday, 17 December 2026](issues/2026/2026-12-17.md) | [data](system/data/2026/2026-12-17.json) |
 | 2026-12-10 | [Thursday, 10 December 2026](issues/2026/2026-12-10.md) | [data](system/data/2026/2026-12-10.json) |
 | 2026-12-07 | [Monday, 7 December 2026](issues/2026/2026-12-07.md) | [data](system/data/2026/2026-12-07.json) |
 | 2026-11-30 | [Monday, 30 November 2026](issues/2026/2026-11-30.md) | [data](system/data/2026/2026-11-30.json) |
-| 2026-11-28 | [Saturday, 28 November 2026](issues/2026/2026-11-28.md) | [data](system/data/2026/2026-11-28.json) |
+
+[All issues](issues)
 
 ## What it covers
 
